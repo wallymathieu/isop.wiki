@@ -13,9 +13,9 @@ If your exe is called "businessapp.exe"
 You can invoke the controller below
 <pre><code>public class CustomerController
 {
-    public void Add(string name)
+    public string Add(string name)
     {
-        System.Console.WriteLine("invoking action Add on customercontroller with name : " + name);
+        return "invoking action Add on customercontroller with name : " + name;
     }
 }</code></pre>
 By executing:
