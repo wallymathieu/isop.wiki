@@ -1,10 +1,10 @@
 To use the library in it's simplest form you tell it to recognize a CustomerController:
 
-<pre><code>System.Console.WriteLine(
+<pre><code>
    ArgumentParser.Build()
      .Recognize(typeof(CustomerController));
      .Parse(args)
-     .Invoke());
+     .Invoke(Console.Out);
 </code></pre>
 
 Invoke tells the library to execute based on the Parsed input.
