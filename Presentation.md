@@ -1,4 +1,3 @@
-
 h1. Isop
 
 h2. Intro: Overview
@@ -58,6 +57,8 @@ Then invoking your program by
 After you have put Isop.Cli.exe in the same folder as your dll that contains the class IsopConfiguration.
 
 Look at the <a href="/wallymathieu/isop/blob/master/Example.Cli/Program.cs">Example Cli project</a> for the most recent example of how it is used. 
+
+Also look at the "usage":/wallymathieu/isop/wiki/Usage section of the wiki.
 
 h2. Contrib: How to change? 
 
