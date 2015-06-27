@@ -1,4 +1,6 @@
-## Isop is intended to make testing of 'Isop'-controllers easy
+## Isop does not get in your way
+
+### No need for inheritance
 
 ### Register your dependency injection framework or object factory
 
