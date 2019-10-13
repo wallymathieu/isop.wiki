@@ -36,7 +36,7 @@ You're hooking it up by writing something like:
     return await appHost.Parse(args).TryInvokeAsync();
 }</code></pre>
 
-Look at the <a href="/wallymathieu/isop/blob/master/Example/Program.cs">Example project</a> for the most recent example of how it is used. 
+Look at the <a href="/wallymathieu/isop/blob/master/src/Example/Program.cs">Example project</a> for the most recent example of how it is used. 
 
 Also look at the "usage":/wallymathieu/isop/wiki/Usage section of the wiki.
 
